@@ -66,7 +66,7 @@ Then open http://localhost:8000. Serve from the repo root, because pages load as
 
 The site is hosted on Vercel as a static site. Every page loads Google Analytics 4 and Vercel Insights. `robots.txt` allows all crawlers, names the main AI search crawlers explicitly, blocks only `/_vercel/`, and points to the sitemap.
 
-`https://kewicare.com/` is the one official address. `vercel.json` sends any request for `www.kewicare.com` to the same path on `kewicare.com` with a permanent (308) redirect, so search engines see one copy of each page. Canonicals, the sitemap and all JSON-LD use `https://kewicare.com/` without `www`. Don't set `kewicare.com` to redirect to `www` in the Vercel Domains settings, because the two redirects would loop.
+`https://kewicare.com/` is the one official address. In the Vercel Domains settings, `www.kewicare.com` redirects to `kewicare.com` with a permanent (308) redirect, so search engines see one copy of each page. Keep it that way. Canonicals, the sitemap and all JSON-LD use `https://kewicare.com/` without `www`.
 
 ## Search engine pings (IndexNow)
 

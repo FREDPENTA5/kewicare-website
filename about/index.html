@@ -35,110 +35,110 @@
 
   <!-- Structured Data (Breadcrumbs & TravelAgency Schema) -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://kewicare.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://kewicare.com/about/"
+        }
+      ]
+    },
+    {
+      "@type": "TravelAgency",
+      "@id": "https://kewicare.com/#organization",
+      "name": "Kewicare Safaris",
+      "alternateName": "Kewicare Safaris Uganda",
+      "url": "https://kewicare.com/",
+      "logo": "https://kewicare.com/logos/kewicare-logo-1000px.png",
+      "image": "https://kewicare.com/big-5-safari-uganda.png",
+      "description": "Kewicare Safaris is a licensed Kampala-based tour operator specializing in gorilla trekking, wildlife safaris, and custom Uganda trips with transparent pricing.",
+      "telephone": "+256-731-985269",
+      "email": "info@kewicare.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nansana",
+        "addressRegion": "Wakiso",
+        "addressCountry": "UG"
+      },
+      "priceRange": "$$$",
+      "currenciesAccepted": "USD, EUR, GBP, UGX",
+      "paymentAccepted": "Credit Card, Bank Wire Transfer, Airtel Money",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Uganda"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "East Africa"
+        }
+      ],
+      "knowsAbout": [
+        "Bwindi Impenetrable National Park Gorilla Trekking",
+        "Uganda Wildlife Authority (UWA) Gorilla Permits",
+        "Uganda Tourism Board (UTB) Regulations",
+        "Queen Elizabeth National Park Tree-Climbing Lions",
+        "Murchison Falls National Park Boat Cruises",
+        "Kibale Forest Chimpanzee Habituation",
+        "Kidepo Valley Wilderness Safaris",
+        "Lake Mburo Walking Safaris"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Uganda Safari Services",
         "itemListElement": [
           {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://kewicare.com/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Gorilla Trekking Safaris"
+            }
           },
           {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "About",
-            "item": "https://kewicare.com/about/"
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Big Five Wildlife Safaris"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Tailor-Made Uganda Itineraries"
+            }
           }
         ]
-      },
-      {
-        "@type": "TravelAgency",
-        "@id": "https://kewicare.com/#travelagency",
-        "name": "Kewicare Safaris",
-        "alternateName": "Kewicare Safaris Uganda",
-        "url": "https://kewicare.com/",
-        "logo": "https://kewicare.com/logos/kewicare-logo.svg",
-        "image": "https://kewicare.com/big-5-safari-uganda.png",
-        "description": "Kewicare Safaris is a licensed Kampala-based tour operator specializing in gorilla trekking, wildlife safaris, and custom Uganda trips with transparent pricing.",
-        "telephone": "+256-731-985269",
-        "email": "info@kewicare.com",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Plot 14, Lugogo Bypass",
-          "addressLocality": "Kampala",
-          "addressRegion": "Central Region",
-          "postalCode": "256",
-          "addressCountry": "UG"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 0.3344,
-          "longitude": 32.6057
-        },
-        "priceRange": "$$$",
-        "currenciesAccepted": "USD, EUR, GBP, UGX",
-        "paymentAccepted": "Credit Card, Bank Wire Transfer, Airtel Money",
-        "openingHoursSpecification": {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-          "opens": "07:00",
-          "closes": "21:00"
-        },
-        "areaServed": [
-          {
-            "@type": "Country",
-            "name": "Uganda"
-          },
-          {
-            "@type": "AdministrativeArea",
-            "name": "East Africa"
-          }
-        ],
-        "knowsAbout": [
-          "Bwindi Impenetrable National Park Gorilla Trekking",
-          "Uganda Wildlife Authority (UWA) Gorilla Permits",
-          "Uganda Tourism Board (UTB) Regulations",
-          "Queen Elizabeth National Park Tree-Climbing Lions",
-          "Murchison Falls National Park Boat Cruises",
-          "Kibale Forest Chimpanzee Habituation",
-          "Kidepo Valley Wilderness Safaris",
-          "Lake Mburo Walking Safaris"
-        ],
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Uganda Safari Services",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Gorilla Trekking Safaris"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Big Five Wildlife Safaris"
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": "Custom Tailor-Made Uganda Itineraries"
-              }
-            }
-          ]
-        }
       }
-    ]
-  }
-  </script>
+    }
+  ]
+}
+</script>
 
   <style>
     /* Scoped visual polish for About Page */
@@ -368,7 +368,7 @@
               <strong>Born and headquartered in Kampala</strong>, Kewicare Safaris was founded by native Ugandans who spent their childhoods within reach of the Great Rift Valley, the foothills of the Rwenzori Mountains, and the verdant rainforests of western Uganda. For generations, foreign travelers paid steep markups to overseas brokers who had never walked a trail in <a href="/destinations/">Bwindi Impenetrable National Park</a> or driven the tracks of Queen Elizabeth National Park. We started Kewicare to change that dynamic: to connect visitors directly with experienced local planners, vetted drivers, and certified rangers who know every seasonal animal corridor, every hidden river bend, and every rural community.
             </p>
             <p>
-              As a fully registered tour operator licensed by the <strong>Uganda Tourism Board (UTB)</strong> and recognized by the <strong>Uganda Wildlife Authority (UWA)</strong>, we manage every facet of your itinerary from our central operations desk on Lugogo Bypass in Kampala. Our team works hand-in-hand with UWA headquarters to secure official, non-refundable gorilla trekking and chimpanzee habituation permits directly from the source. Whether securing permits for <a href="/gorilla-trekking/">mountain gorilla expeditions in Bwindi</a> — home to over 459 mountain gorillas, almost half the planet’s surviving population — or arranging private game drives across the 3,893-square-kilometer expanse of Murchison Falls National Park, we cut out third-party brokers so your investment goes directly into your travel experience.
+              As a fully registered tour operator licensed by the <strong>Uganda Tourism Board (UTB)</strong> and recognized by the <strong>Uganda Wildlife Authority (UWA)</strong>, we manage every facet of your itinerary from our operations office in Nansana, just outside Kampala. Our team works hand-in-hand with UWA headquarters to secure official, non-refundable gorilla trekking and chimpanzee habituation permits directly from the source. Whether securing permits for <a href="/gorilla-trekking/">mountain gorilla expeditions in Bwindi</a> — home to over 459 mountain gorillas, almost half the planet’s surviving population — or arranging private game drives across the 3,893-square-kilometer expanse of Murchison Falls National Park, we cut out third-party brokers so your investment goes directly into your travel experience.
             </p>
             <p>
               Our overarching mission is simple yet uncompromising: to make Uganda’s untamed biodiversity and warm hospitality accessible to curious travelers worldwide, while ensuring tangible economic benefits reach the communities living alongside our national parks. Under Uganda’s national conservation model, <strong>20% of all park entrance fees</strong> are channeled back to bordering communities to build health clinics, construct schools, and mitigate human-wildlife conflict. We deepen this impact by employing indigenous guides, hiring local porters on every trek, and partnering with eco-certified safari lodges that purchase their organic produce from neighboring villages. When you travel with us, your safari directly protects endangered species and empowers the people who safeguard them.
@@ -651,7 +651,7 @@
       </div>
       <div class="footer-bottom">
         <span>&#169; 2026 Kewicare Safaris. All rights reserved.</span>
-        <span>Kampala, Uganda</span>
+        <span>Nansana, Uganda</span>
       </div>
     </div>
   </footer>

@@ -60,7 +60,7 @@ Then open http://localhost:8000. Serve from the repo root, because pages load as
 2. Give it a unique title (about 40 to 55 characters, main keyword first), a meta description, and a self-referencing canonical that ends in a slash, for example `https://kewicare.com/about/`.
 3. Add `BreadcrumbList` JSON-LD like the other inner pages.
 4. Add the page to `sitemap.xml` and link it from the nav or from related pages.
-5. Keep business details identical everywhere. The name, phone, email and address appear in the visible footer and in the `TravelAgency` JSON-LD on `/`, `/about/`, `/contact/`, `/faq/`, `/gorilla-trekking/` and `/reviews/`. Every one of those nodes uses the same `@id` (`https://kewicare.com/#organization`), the address Nansana, Wakiso, UG, and opening hours Monday to Saturday, 08:00 to 20:00. If a detail changes, update all of them together. Google compares these pages, and conflicting details make it less sure which name and location belong to the site.
+5. Keep business details identical everywhere. The name, phone, email and address appear in the visible footer and in the `TravelAgency` JSON-LD on `/`, `/about/`, `/contact/`, `/faq/`, `/gorilla-trekking/` and `/reviews/`. Every one of those nodes uses the same `@id` (`https://kewicare.com/#organization`), the address Nansana, Wakiso, UG, opening hours Monday to Friday, 08:00 to 20:00, and a `sameAs` link to the TripAdvisor listing. If a detail changes, update all of them together. Google compares these pages, and conflicting details make it less sure which name and location belong to the site.
 
 ## Hosting and analytics
 

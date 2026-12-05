@@ -1,0 +1,45 @@
+# Tells Bing, Yandex, Naver, Seznam and other IndexNow engines that the site
+# changed, so they recrawl it. Bing's index also feeds ChatGPT search,
+# Copilot, DuckDuckGo and Yahoo.
+name: IndexNow
+
+on:
+  push:
+    branches: [master]
+    paths: ["**.html", "sitemap.xml"]
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    env:
+      HOST: kewicare.com
+      KEY: 7f2169f5d8153fe03f55020edb71515f
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Wait until the key file is live
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fsS "https://$HOST/$KEY.txt" | grep -q "$KEY"; then
+              echo "Key file is live"
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "Key file not reachable after 10 minutes"
+          exit 1
+
+      - name: Give Vercel time to finish the new deploy
+        run: sleep 90
+
+      - name: Submit every sitemap URL
+        run: |
+          grep -oP '(?<=<loc>)[^<]+' sitemap.xml | jq -R . | jq -s . > urls.json
+          jq -n --arg host "$HOST" --arg key "$KEY" --slurpfile urls urls.json \
+            '{host: $host, key: $key, keyLocation: ("https://" + $host + "/" + $key + ".txt"), urlList: $urls[0]}' > body.json
+          code=$(curl -sS -o resp.txt -w '%{http_code}' -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" --data @body.json)
+          echo "IndexNow replied $code"
+          cat resp.txt
+          case "$code" in 200|202) exit 0 ;; *) exit 1 ;; esac

@@ -51,59 +51,71 @@
 
   <!-- Structured Data: ContactPage & TravelAgency with contactPoint -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ContactPage",
-    "name": "Contact Kewicare Safaris — Plan Your Uganda Trip Today",
-    "description": "Contact Kewicare Safaris to start planning your Uganda gorilla trekking or safari trip. Custom itineraries within 48 hours. Email, WhatsApp, or form.",
-    "url": "https://kewicare.com/contact/",
-    "mainEntity": {
-      "@type": "TravelAgency",
-      "@id": "https://kewicare.com/#travelagency",
-      "name": "Kewicare Safaris",
-      "url": "https://kewicare.com/",
-      "logo": "https://kewicare.com/logos/kewicare-logo-1000px.png",
-      "image": "https://kewicare.com/uganda-safari.jpg",
-      "email": "info@kewicare.com",
-      "telephone": "+256-731-985269",
-      "priceRange": "$$",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Kampala",
-        "addressCountry": "UG"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "0.3136",
-        "longitude": "32.5811"
-      },
-      "openingHoursSpecification": [
-        {
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact Kewicare Safaris — Plan Your Uganda Trip Today",
+  "description": "Contact Kewicare Safaris to start planning your Uganda gorilla trekking or safari trip. Custom itineraries within 48 hours. Email, WhatsApp, or form.",
+  "url": "https://kewicare.com/contact/",
+  "mainEntity": {
+    "@type": "TravelAgency",
+    "@id": "https://kewicare.com/#organization",
+    "name": "Kewicare Safaris",
+    "url": "https://kewicare.com/",
+    "logo": "https://kewicare.com/logos/kewicare-logo-1000px.png",
+    "image": "https://kewicare.com/uganda-safari.jpg",
+    "email": "info@kewicare.com",
+    "telephone": "+256-731-985269",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nansana",
+      "addressRegion": "Wakiso",
+      "addressCountry": "UG"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "08:00",
+      "closes": "20:00"
+    },
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+256-731-985269",
+        "contactType": "customer service",
+        "email": "info@kewicare.com",
+        "areaServed": "Worldwide",
+        "availableLanguage": [
+          "English",
+          "Luganda",
+          "Swahili"
+        ],
+        "hoursAvailable": {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
           "opens": "08:00",
           "closes": "20:00"
         }
-      ],
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+256-731-985269",
-          "contactType": "customer service",
-          "email": "info@kewicare.com",
-          "areaServed": "Worldwide",
-          "availableLanguage": ["English", "Luganda", "Swahili"],
-          "hoursAvailable": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "20:00"
-          }
-        }
-      ]
-    }
+      }
+    ]
   }
-  </script>
+}
+</script>
 
   <!-- Fonts & Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -196,7 +208,7 @@
               </svg>
               <div>
                 <div class="channel-label">Operations Office</div>
-                <div class="channel-value">Kampala, Uganda</div>
+                <div class="channel-value">Nansana, Uganda</div>
               </div>
             </div>
 
@@ -429,7 +441,7 @@
       </div>
       <div class="footer-bottom">
         <span>&#169; 2026 Kewicare Safaris. All rights reserved.</span>
-        <span>Kampala, Uganda</span>
+        <span>Nansana, Uganda</span>
       </div>
     </div>
   </footer>

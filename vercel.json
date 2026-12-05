@@ -1,3 +1,12 @@
 {
-  "trailingSlash": true
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www\\.kewicare\\.com" }],
+      "destination": "https://kewicare.com/:path*",
+      "permanent": true
+    }
+  ]
 }

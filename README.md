@@ -60,8 +60,16 @@ Then open http://localhost:8000. Serve from the repo root, because pages load as
 2. Give it a unique title (about 40 to 55 characters, main keyword first), a meta description, and a self-referencing canonical that ends in a slash, for example `https://kewicare.com/about/`.
 3. Add `BreadcrumbList` JSON-LD like the other inner pages.
 4. Add the page to `sitemap.xml` and link it from the nav or from related pages.
-5. Keep business details identical everywhere. The name, phone, email and address appear in the visible footer and in the `TravelAgency` JSON-LD on `/`, `/about/`, `/contact/`, `/faq/`, `/gorilla-trekking/` and `/reviews/`. If a detail changes, update all of them together.
+5. Keep business details identical everywhere. The name, phone, email and address appear in the visible footer and in the `TravelAgency` JSON-LD on `/`, `/about/`, `/contact/`, `/faq/`, `/gorilla-trekking/` and `/reviews/`. Every one of those nodes uses the same `@id` (`https://kewicare.com/#organization`), the address Nansana, Wakiso, UG, and opening hours Monday to Saturday, 08:00 to 20:00. If a detail changes, update all of them together. Google compares these pages, and conflicting details make it less sure which name and location belong to the site.
 
 ## Hosting and analytics
 
-The site is hosted on Vercel as a static site. Every page loads Google Analytics 4 and Vercel Insights. `robots.txt` allows all crawlers, blocks only `/_vercel/`, and points to the sitemap.
+The site is hosted on Vercel as a static site. Every page loads Google Analytics 4 and Vercel Insights. `robots.txt` allows all crawlers, names the main AI search crawlers explicitly, blocks only `/_vercel/`, and points to the sitemap.
+
+`https://kewicare.com/` is the one official address. `vercel.json` sends any request for `www.kewicare.com` to the same path on `kewicare.com` with a permanent (308) redirect, so search engines see one copy of each page. Canonicals, the sitemap and all JSON-LD use `https://kewicare.com/` without `www`. Don't set `kewicare.com` to redirect to `www` in the Vercel Domains settings, because the two redirects would loop.
+
+## Search engine pings (IndexNow)
+
+`.github/workflows/indexnow.yml` runs on every push to `master` that changes an HTML file or `sitemap.xml`. It waits for the deploy, then submits every sitemap URL to IndexNow, which shares it with Bing, Yandex, Naver, Seznam and the other IndexNow engines. Bing's index also feeds ChatGPT search, Copilot, DuckDuckGo and Yahoo. The key file `7f2169f5d8153fe03f55020edb71515f.txt` in the repo root proves to those engines that the pings come from this site, so keep it. You can also run the workflow by hand from the Actions tab.
+
+When you add a page, add it to `sitemap.xml` and update its `<lastmod>` date, so the next ping includes it.

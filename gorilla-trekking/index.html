@@ -61,60 +61,63 @@
 
   <!-- JSON-LD TouristTrip -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "TouristTrip",
-    "name": "Gorilla Trekking in Bwindi",
-    "description": "Guided mountain gorilla trekking expedition in Bwindi Impenetrable National Park and Mgahinga Gorilla National Park in Uganda, led by Uganda Wildlife Authority (UWA) certified rangers.",
-    "touristType": [
-      "Wildlife Enthusiasts",
-      "Adventure Travelers",
-      "Nature Photographers",
-      "Eco Tourists"
-    ],
-    "provider": {
-      "@type": "TravelAgency",
-      "name": "Kewicare Safaris",
-      "url": "https://kewicare.com/",
-      "logo": "https://kewicare.com/logos/kewicare-logo-1000px.png",
-      "email": "info@kewicare.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Kampala",
-        "addressCountry": "UG"
+{
+  "@context": "https://schema.org",
+  "@type": "TouristTrip",
+  "name": "Gorilla Trekking in Bwindi",
+  "description": "Guided mountain gorilla trekking expedition in Bwindi Impenetrable National Park and Mgahinga Gorilla National Park in Uganda, led by Uganda Wildlife Authority (UWA) certified rangers.",
+  "touristType": [
+    "Wildlife Enthusiasts",
+    "Adventure Travelers",
+    "Nature Photographers",
+    "Eco Tourists"
+  ],
+  "provider": {
+    "@type": "TravelAgency",
+    "@id": "https://kewicare.com/#organization",
+    "name": "Kewicare Safaris",
+    "url": "https://kewicare.com/",
+    "logo": "https://kewicare.com/logos/kewicare-logo-1000px.png",
+    "email": "info@kewicare.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nansana",
+      "addressRegion": "Wakiso",
+      "addressCountry": "UG"
+    },
+    "telephone": "+256-731-985269"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "800",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "validFrom": "2026-01-01",
+    "description": "Standard Uganda Wildlife Authority (UWA) Mountain Gorilla Trekking Permit per person, including armed ranger escorts, advance tracker coordination, and one hour with habituated gorilla family."
+  },
+  "itinerary": {
+    "@type": "ItemList",
+    "numberOfItems": 3,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Arrival and Transfer to Bwindi Impenetrable National Park"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Early Morning Briefing and Mountain Gorilla Trekking in Bwindi"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Batwa Cultural Visit or Transfer to Queen Elizabeth National Park"
       }
-    },
-    "offers": {
-      "@type": "Offer",
-      "price": "800",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock",
-      "validFrom": "2026-01-01",
-      "description": "Standard Uganda Wildlife Authority (UWA) Mountain Gorilla Trekking Permit per person, including armed ranger escorts, advance tracker coordination, and one hour with habituated gorilla family."
-    },
-    "itinerary": {
-      "@type": "ItemList",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Arrival and Transfer to Bwindi Impenetrable National Park"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Early Morning Briefing and Mountain Gorilla Trekking in Bwindi"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Batwa Cultural Visit or Transfer to Queen Elizabeth National Park"
-        }
-      ]
-    }
+    ]
   }
-  </script>
+}
+</script>
 
   <!-- JSON-LD FAQPage -->
   <script type="application/ld+json">
@@ -735,7 +738,7 @@
     </div>
     <div class="footer-bottom">
       <span>&#169; 2026 Kewicare Safaris. All rights reserved.</span>
-      <span>Kampala, Uganda</span>
+      <span>Nansana, Uganda</span>
     </div>
   </div>
 </footer>

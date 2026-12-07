@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kewicare.com/</loc>
     <lastmod>2026-12-05</lastmod>
@@ -23,6 +24,62 @@
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kewicare.com/gallery/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/lake-mburo-giraffe-walking-safari-group.jpg</image:loc>
+      <image:title>Wild Giraffes in Lake Mburo National Park</image:title>
+      <image:caption>Kewicare Safaris travelers and ranger guides on a walking safari among Rothschild giraffes in Lake Mburo National Park, Uganda.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/uganda-equator-kewicare-group-safari.jpg</image:loc>
+      <image:title>Group Safari Stop at the Uganda Equator</image:title>
+      <image:caption>Kewicare Safaris group travelers and guides celebrating at the Uganda Equator monument in Kayabwe en route to Lake Mburo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/lake-mburo-national-park-uwa-sign-group.jpg</image:loc>
+      <image:title>Arriving at Lake Mburo National Park</image:title>
+      <image:caption>Kewicare Safaris travelers and guides at the Uganda Wildlife Authority Lake Mburo National Park entrance.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/lake-mburo-walking-safari-rangers-vans.jpg</image:loc>
+      <image:title>Guided Savannah Walk &amp; Safari Vans in Lake Mburo</image:title>
+      <image:caption>Armed UWA ranger and Kewicare guide leading travelers across acacia savannah toward pop-up roof safari vans in Lake Mburo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/kewicare-guide-noah-giraffes-lake-mburo.jpg</image:loc>
+      <image:title>Kewicare Guide Capturing Giraffes in Lake Mburo</image:title>
+      <image:caption>Kewicare Safaris guide photographing wild Rothschild giraffes during a walking safari in Lake Mburo National Park.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/kewicare-team-ankole-cattle-monument-mbarara.jpg</image:loc>
+      <image:title>Kewicare Guide at Mbarara Ankole Cattle Monument</image:title>
+      <image:caption>Kewicare Safaris guide beside the Ankole long-horned cattle statue in Mbarara en route to Igongo Cultural Centre.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/kewicare-team-forest-trail-smiling.jpg</image:loc>
+      <image:title>Kewicare Safaris Guide Team on Forest Trail</image:title>
+      <image:caption>Three Kewicare Safaris guides smiling along a red-earth forest trail in Uganda holding a Kewicare Safaris sign and binoculars.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/kewicare-team-forest-trail-wide.jpg</image:loc>
+      <image:title>Scouting Lush Ugandan Rainforest Trails</image:title>
+      <image:caption>Kewicare Safaris team standing beneath tall tropical trees along a red murram forest path in Uganda.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/kewicare-team-branded-signs-duo.jpg</image:loc>
+      <image:title>Licensed Uganda Safari Operators on the Ground</image:title>
+      <image:caption>Two Kewicare Safaris team members holding Kewicare Safaris emblems on a Ugandan woodland trail.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kewicare.com/images/gallery/kewicare-team-binoculars-forest-trail.jpg</image:loc>
+      <image:title>Birding &amp; Wildlife Spotting in Uganda</image:title>
+      <image:caption>Kewicare Safaris guides raising binoculars to spot forest birds and primates along a green Ugandan safari trail.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://kewicare.com/how-it-works/</loc>

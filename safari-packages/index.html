@@ -62,7 +62,7 @@
     "@type": "ItemList",
     "name": "Uganda Safari Packages & Tours",
     "description": "Featured safari packages and gorilla trekking tours across Uganda operated by Kewicare Safaris.",
-    "numberOfItems": 6,
+    "numberOfItems": 8,
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -180,6 +180,49 @@
             "price": "3200",
             "availability": "https://schema.org/InStock",
             "url": "https://kewicare.com/safari-packages/#honeymoon-safari"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "item": {
+          "@type": "TouristTrip",
+          "name": "7-Day Uganda Wildlife & Primate Safari",
+          "description": "7 Days / 6 Nights from Entebbe to Kampala: Kibale chimpanzee tracking, Queen Elizabeth game drive and Kazinga Channel boat cruise, Bwindi (Rushaga) mountain gorilla trekking, and Lake Mburo game drives. Chimpanzee and gorilla permits included.",
+          "image": "https://kewicare.com/images/gallery/kewicare-guide-noah-giraffes-lake-mburo.jpg",
+          "url": "https://kewicare.com/safari-packages/#wildlife-primate-7-day",
+          "provider": {
+            "@id": "https://kewicare.com/#organization"
+          },
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": "5550",
+            "availability": "https://schema.org/InStock",
+            "url": "https://kewicare.com/safari-packages/#wildlife-primate-7-day"
+          }
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "item": {
+          "@type": "TouristTrip",
+          "name": "8-Day Wildlife & Primates Family Adventure",
+          "description": "8 Days / 7 Nights for a group of 6: Ziwa Rhino Sanctuary, Murchison Falls game drive and Nile boat cruise, Queen Elizabeth and Ishasha, Bwindi gorilla trekking with a Batwa cultural experience, and Lake Bunyonyi.",
+          "image": "https://kewicare.com/images/packages/murchison-falls-top-of-the-falls.jpg",
+          "url": "https://kewicare.com/safari-packages/#wildlife-primates-8-day-group",
+          "provider": {
+            "@id": "https://kewicare.com/#organization"
+          },
+          "offers": {
+            "@type": "Offer",
+            "priceCurrency": "USD",
+            "price": "20405",
+            "description": "Total price for a group of 6",
+            "availability": "https://schema.org/InStock",
+            "url": "https://kewicare.com/safari-packages/#wildlife-primates-8-day-group"
           }
         }
       }
@@ -488,6 +531,47 @@
     .package-actions .btn {
       padding: 10px 20px;
       font-size: 14px;
+    }
+
+    /* Keep the duration pill on one line for the newer cards */
+    #wildlife-primate-7-day .tag-duration,
+    #wildlife-primates-8-day-group .tag-duration {
+      white-space: nowrap;
+    }
+    #wildlife-primate-7-day .tag-duration svg,
+    #wildlife-primates-8-day-group .tag-duration svg {
+      flex-shrink: 0;
+    }
+
+    /* Inclusions inside package cards */
+    .inclusion-block {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .inclusion-block h4 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--black);
+      margin: 0 0 6px;
+    }
+    .inclusion-block ul {
+      margin: 0;
+      padding-left: 18px;
+      list-style: disc;
+      font-size: 13px;
+      color: var(--grey-600);
+      line-height: 1.6;
+    }
+    .inclusion-block li {
+      margin-bottom: 4px;
+    }
+    .inclusion-block p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--grey-600);
+      line-height: 1.6;
     }
 
     /* Included Grid */
@@ -1159,6 +1243,405 @@
                 </div>
                 <div class="package-actions">
                   <a href="/contact/?package=honeymoon-couples" class="btn btn-primary">Request Quote</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- WILDLIFE-PRIMATE-7-DAY -->
+          <article class="package-card" id="wildlife-primate-7-day">
+            <div class="package-media" style="background-image: url('/images/gallery/kewicare-guide-noah-giraffes-lake-mburo-1400w.webp');">
+              <div class="package-badges">
+                <span class="tag-duration">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  7 Days / 6 Nights
+                </span>
+                <span class="tag-category">Wildlife &amp; Primates</span>
+              </div>
+              <div class="package-media-foot">
+                <span class="package-route">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                  Kibale ➔ Queen Elizabeth ➔ Bwindi ➔ Lake Mburo
+                </span>
+                <span style="white-space: nowrap;">Entebbe to Kampala</span>
+              </div>
+            </div>
+            <div class="package-content">
+              <h3>Wildlife &amp; Primate Safari</h3>
+              <p class="package-summary">
+                Four national parks in seven days. Track wild chimpanzees in Kibale, search for elephants and lions in Queen Elizabeth, trek <a href="/gorilla-trekking/" style="color:var(--orange); font-weight:500;">mountain gorillas in Bwindi</a> (Rushaga sector), and finish among zebras and giraffes in Lake Mburo. Starts at Entebbe International Airport and ends in Kampala.
+              </p>
+              <ul class="package-highlights">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Chimpanzee Tracking in Kibale:</strong> Follow experienced park guides into the rainforest to find wild chimpanzees. Chimpanzee permit included.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Mountain Gorilla Trek in Bwindi:</strong> One hour with a habituated gorilla family from the Rushaga sector. Gorilla permit included.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Queen Elizabeth Big Game &amp; Boat Cruise:</strong> A morning game drive plus a Kazinga Channel cruise for hippos, crocodiles, elephants and birds.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Lake Mburo Game Drives:</strong> Afternoon and morning drives for zebras, impalas, giraffes, elands and buffaloes, with a possible Equator stop at Kayabwe.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Four Handpicked Lodges:</strong> Nyanja View Safari Lodge, Engiri Safari Lodge, Rushaga Gorilla Lodge and Hyena Lodge.</span>
+                </li>
+              </ul>
+
+              <!-- Expandable Detailed Itinerary -->
+              <details class="itinerary-details">
+                <summary class="itinerary-toggle">
+                  <span>View Day-by-Day Itinerary</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="itinerary-timeline">
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 1</div>
+                    <div class="day-content">
+                      <h4>Entebbe International Airport to Kibale National Park</h4>
+                      <p>Welcome to Uganda! Your professional safari driver-guide meets you at Entebbe International Airport, helps with your luggage and introduces the adventure ahead.</p>
+                      <p>Drive to the Kibale area through lush plantations, rolling hills and traditional villages, with your guide sharing insights into Uganda's culture, traditions and landscapes. Check in at <strong>Nyanja View Safari Lodge</strong>, relax, and enjoy dinner before tomorrow's chimpanzee tracking.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Dinner</span>
+                        <span><strong>Accommodation:</strong> Nyanja View Safari Lodge</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 2</div>
+                    <div class="day-content">
+                      <h4>Chimpanzee Tracking in Kibale to Queen Elizabeth National Park</h4>
+                      <p>After breakfast, head into Kibale National Park with experienced park guides to track wild chimpanzees. Listen for their calls echoing through the tropical rainforest, then watch them feed, groom one another, move through the trees and interact within their social groups while your guides explain their behaviour and why the forest needs protecting.</p>
+                      <p>Continue through the landscapes and rural communities of western Uganda to Queen Elizabeth National Park and check in at <strong>Engiri Safari Lodge</strong>. Depending on your arrival time, an optional wildlife activity may be arranged if conditions permit.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Breakfast, Lunch &amp; Dinner</span>
+                        <span><strong>Accommodation:</strong> Engiri Safari Lodge</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 3</div>
+                    <div class="day-content">
+                      <h4>Game Drive and Kazinga Channel Boat Cruise</h4>
+                      <p>After an early breakfast, set out on a morning game drive across the park's savannah plains. Look for African elephants, buffaloes, Uganda kobs, warthogs and antelopes, and possibly lions and leopards, depending on where you are and your luck.</p>
+                      <p>After lunch and some rest, cruise the Kazinga Channel, the natural waterway linking Lake George and Lake Edward. Watch for hippos resting in the water, Nile crocodiles on the banks, elephants coming down to drink and buffaloes gathering near the shore, along with African fish eagles, kingfishers and pelicans. Return to Engiri Safari Lodge for dinner.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Breakfast, Lunch &amp; Dinner</span>
+                        <span><strong>Accommodation:</strong> Engiri Safari Lodge</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 4</div>
+                    <div class="day-content">
+                      <h4>Queen Elizabeth National Park to Rushaga, Bwindi</h4>
+                      <p>After breakfast, travel through the rolling hills and cultivated landscapes of southwestern Uganda towards Bwindi Impenetrable National Park. Depending on your route, time and road conditions, you may pass through the Ishasha sector, famous for its tree-climbing lions. Sightings are not guaranteed and any stop depends on the day's schedule.</p>
+                      <p>Continue to Rushaga, in the southern sector of Bwindi, and check in at <strong>Rushaga Gorilla Lodge</strong>. Your guide explains the next day's gorilla-trekking arrangements and advises on clothing, footwear, essentials and responsible wildlife viewing.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Breakfast, Lunch &amp; Dinner</span>
+                        <span><strong>Accommodation:</strong> Rushaga Gorilla Lodge</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 5</div>
+                    <div class="day-content">
+                      <h4>Mountain Gorilla Trekking in Bwindi</h4>
+                      <p>After an early breakfast, go to the park headquarters in Rushaga for a briefing by Uganda Wildlife Authority staff on trekking procedures, forest safety, conservation and responsible behaviour around mountain gorillas. Then, with park guides and trackers, trek into the dense rainforest in search of a habituated gorilla family. The trek can take several hours depending on where the gorillas are, the terrain and forest conditions.</p>
+                      <p>Once you find them, you normally have one hour to watch the gorillas feed, groom and care for their young, including the silverback, playful juveniles and nurturing mothers. Return to Rushaga Gorilla Lodge to relax. If time and availability permit, an optional cultural visit to a local community can be arranged.</p>
+                      <p><strong>Important:</strong> Gorilla trekking requires a valid permit, which should be secured in advance. Trek duration and difficulty vary with the location of the gorilla family and the terrain.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Breakfast, Lunch &amp; Dinner</span>
+                        <span><strong>Accommodation:</strong> Rushaga Gorilla Lodge</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 6</div>
+                    <div class="day-content">
+                      <h4>Bwindi to Lake Mburo National Park</h4>
+                      <p>After breakfast, say goodbye to the forests of Bwindi and travel through rolling hills, rural communities and cultivated fields to Lake Mburo National Park, a very different safari of open grasslands, acacia woodland, wetlands and a beautiful lake.</p>
+                      <p>Check in at <strong>Hyena Lodge</strong>, enjoy lunch and relax, then head into the park for an afternoon game drive looking for plains zebras, impalas, elands, buffaloes, giraffes and warthogs. Lake Mburo is particularly famous for its zebras and impalas. Return to the lodge for dinner.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Breakfast, Lunch &amp; Dinner</span>
+                        <span><strong>Accommodation:</strong> Hyena Lodge</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 7</div>
+                    <div class="day-content">
+                      <h4>Morning Game Drive in Lake Mburo to Kampala</h4>
+                      <p>Enjoy breakfast, then set out on a final morning game drive while animals are active across the park's grasslands and woodlands. Keep your camera ready for zebras grazing on the plains, impalas in the woodland, giraffes browsing and buffaloes in the open.</p>
+                      <p>After the game drive, begin the journey to Kampala. Depending on your route and schedule, you may stop at the Equator crossing near Kayabwe for photographs. Arrival in Kampala is expected at about 8:30 PM, depending on traffic and road conditions.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Breakfast &amp; Lunch</span>
+                        <span><strong>Drop-off:</strong> Kampala</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </details>
+
+              <!-- Expandable Inclusions -->
+              <details class="itinerary-details">
+                <summary class="itinerary-toggle">
+                  <span>What's Included &amp; Excluded</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="inclusion-block">
+                  <div>
+                    <h4>Included</h4>
+                  <ul>
+                    <li><strong>Accommodation:</strong> six nights at the designated safari lodges.</li>
+                    <li><strong>Meals:</strong> breakfast, lunch and dinner as specified in the itinerary.</li>
+                    <li><strong>Transport and guide:</strong> safari transportation throughout the agreed itinerary with a professional driver-guide.</li>
+                    <li><strong>Permits:</strong> chimpanzee tracking permit (Kibale) and mountain gorilla trekking permit (Bwindi).</li>
+                    <li><strong>Park entrance fees</strong> for the national parks in the itinerary.</li>
+                    <li><strong>Activities:</strong> game drives in Queen Elizabeth and Lake Mburo, and the Kazinga Channel boat cruise.</li>
+                    <li><strong>Airport transfers:</strong> airport pick-up and agreed transfer arrangements.</li>
+                  </ul>
+                  </div>
+                  <div>
+                    <h4>Not included</h4>
+                  <ul>
+                    <li>International air tickets.</li>
+                    <li>Uganda visa fees and other travel documentation costs.</li>
+                    <li>Travel insurance.</li>
+                    <li>Personal expenses, including souvenirs and laundry.</li>
+                    <li>Alcoholic beverages and other drinks not covered by the accommodation package.</li>
+                    <li>Optional activities not specified in the itinerary.</li>
+                    <li>Additional accommodation before or after the safari.</li>
+                    <li>Medical expenses and personal medication.</li>
+                    <li>Additional transportation outside the agreed itinerary.</li>
+                    <li>Any other services or expenses not listed under inclusions.</li>
+                  </ul>
+                  </div>
+                  <p><strong>Note:</strong> Additional activities, transfers and itinerary changes may attract extra charges. Please confirm all arrangements before booking.</p>
+                </div>
+              </details>
+
+              <div class="package-tags">
+                <span class="spec-pill">Chimpanzee Tracking</span>
+                <span class="spec-pill"><a href="/gorilla-trekking/" style="color:inherit;">Gorilla Trekking</a></span>
+                <span class="spec-pill">Kazinga Channel Cruise</span>
+                <span class="spec-pill">4 National Parks</span>
+                <span class="spec-pill">Permits Included</span>
+              </div>
+              <div class="package-footer">
+                <div class="package-pricing">
+                  <span class="pricing-label">Price</span>
+                  <span class="pricing-val">$5,550 <span>/ person</span></span>
+                </div>
+                <div class="package-actions">
+                  <a href="/contact/?package=wildlife-primate-7-day" class="btn btn-primary">Request Quote</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- WILDLIFE-PRIMATES-8-DAY-GROUP -->
+          <article class="package-card" id="wildlife-primates-8-day-group">
+            <div class="package-media" style="background-image: url('/images/packages/murchison-falls-top-of-the-falls.webp');">
+              <div class="package-badges">
+                <span class="tag-duration">
+                  <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  8 Days / 7 Nights
+                </span>
+                <span class="tag-category">Family Adventure</span>
+              </div>
+              <div class="package-media-foot">
+                <span class="package-route">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+                  Ziwa ➔ Murchison ➔ Queen Elizabeth ➔ Bwindi
+                </span>
+                <span style="white-space: nowrap;">Group of 6</span>
+              </div>
+            </div>
+            <div class="package-content">
+              <h3>Wildlife &amp; Primates Family Adventure</h3>
+              <p class="package-summary">
+                An eight-day Uganda circuit for a group of six: white rhino tracking at Ziwa, game drives and a Nile boat cruise at Murchison Falls, Queen Elizabeth's Kazinga Channel and Ishasha tree-climbing lions, <a href="/gorilla-trekking/" style="color:var(--orange); font-weight:500;">gorilla trekking</a> with a Batwa cultural experience in Bwindi, and a calm finish at Lake Bunyonyi.
+              </p>
+              <ul class="package-highlights">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Ziwa Rhino Tracking:</strong> Spend time with African white rhinos at Ziwa Rhino and Wildlife Ranch on the way to Murchison Falls.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Murchison Falls Game Drive &amp; Nile Cruise:</strong> A full wildlife day: game drive, a 3-hour boat cruise to the falls, and a visit to the top of the falls.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Queen Elizabeth &amp; Ishasha:</strong> Game drive, Kazinga Channel boat cruise, twin crater lakes at sunset, and a search for tree-climbing lions.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Gorilla Trekking &amp; Batwa Experience:</strong> One hour with mountain gorillas, then a cultural encounter with the Batwa forest people. Gorilla permits included.</span>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span><strong>Lake Bunyonyi Finish:</strong> Overnight at Arcadia Lodges Bunyonyi before the scenic drive back via Mbarara.</span>
+                </li>
+              </ul>
+
+              <!-- Expandable Detailed Itinerary -->
+              <details class="itinerary-details">
+                <summary class="itinerary-toggle">
+                  <span>View Day-by-Day Itinerary</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="itinerary-timeline">
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 1</div>
+                    <div class="day-content">
+                      <h4>Entebbe International Airport to Luweero</h4>
+                      <p>Karibu, welcome to Uganda! On arrival at Entebbe International Airport you are received by your safari guides and driven to Luweero, about 2 hours 20 minutes from Entebbe. Check in at <strong>Ziwa Rhino Cottages</strong> and take time to relax and unwind before the days of adventure ahead.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Lunch &amp; Dinner (full board)</span>
+                        <span><strong>Accommodation:</strong> Ziwa Rhino Cottages</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 2</div>
+                    <div class="day-content">
+                      <h4>Ziwa Rhino Sanctuary to Murchison Falls National Park</h4>
+                      <p>Set off early in the morning, at about 5:00 AM, with your safari driver-guide. Stop for a quick snack at Café Marlette in Nakasongola and spend about an hour at <strong>Ziwa Rhino and Wildlife Ranch</strong>, getting an up-close encounter with African white rhinos in the wild and learning about their lives on the ranch.</p>
+                      <p>Continue along the Nakasongola to Masindi highway, reaching Masindi town in the late afternoon, then enter the park's southern sector through the Kichumbanyombo Gate. The drive passes through the beautiful Budongo Forest. Arrive at <strong>Sambiya River Lodge</strong>, inside the park, for dinner and a campfire evening.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Full board at the lodge</span>
+                        <span><strong>Accommodation:</strong> Sambiya River Lodge</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 3</div>
+                    <div class="day-content">
+                      <h4>Game Drive and Wildlife Boat Cruise in Murchison Falls</h4>
+                      <p>After an early breakfast at 6:00 AM, set out on a game drive towards the Albertine region and the hippo pools. Look for Uganda kobs, waterbucks, bushbucks, Jackson's hartebeest and warthogs, with lions, leopards and hyenas possible, plus eagles and vultures overhead.</p>
+                      <p>Return to the lodge for lunch and time for nature walks and photography. In the afternoon, take the wildlife boat cruise on the Nile to the falls and back, about 3 hours, watching for hippos, Nile crocodiles, herds of elephants and buffaloes on the riverbanks, and birds such as kingfishers, fish eagles and cormorants. End the day with a campfire at the lodge.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Full board at the lodge</span>
+                        <span><strong>Accommodation:</strong> Sambiya River Lodge</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 4</div>
+                    <div class="day-content">
+                      <h4>Top of the Falls to Kibale National Park</h4>
+                      <p>Enjoy a relaxed morning with a transfer to the top of Murchison Falls for breakfast and a visit to the falls. Then begin the long scenic drive to Kibale, about 7 hours, passing upcountry villages, tea estates and farmland that show everyday rural life in Uganda.</p>
+                      <p>Stop for lunch in the evergreen tourism city of Fort Portal, then continue to Kibale, arriving in the early evening to check in at <strong>Mountains of the Moon</strong> for dinner and an overnight stay.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Lunch in Fort Portal &amp; Dinner at the lodge</span>
+                        <span><strong>Accommodation:</strong> Mountains of the Moon</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 5</div>
+                    <div class="day-content">
+                      <h4>Queen Elizabeth Game Drive, Kazinga Channel and Crater Lakes</h4>
+                      <p>Join your safari guide early in the morning for a game drive through the savannah in search of lions, leopards, elephants and antelopes. Then continue to the Kazinga Channel for a boat cruise.</p>
+                      <p>Return to the lodge for lunch and a swim. In the evening, enjoy sunset views over the twin crater lakes in Rubirizi.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Full board</span>
+                        <span><strong>Accommodation:</strong> Buffalo Safari Lodge (at the Kazinga Channel)</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 6</div>
+                    <div class="day-content">
+                      <h4>Ishasha Tree-Climbing Lions to Bwindi</h4>
+                      <p>Head out early with your guide to the Ishasha sector, home of the famous tree-climbing lions and grazing topis, for a morning game drive.</p>
+                      <p>After lunch at Ishasha, continue to Bwindi Impenetrable Forest (allow about 6 to 7 hours of travel) and check in at <strong>Gorilla Leisure Lodge</strong> to rest and save your energy for a long, fun-filled trekking day.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Lunch at Ishasha &amp; Dinner at the lodge</span>
+                        <span><strong>Accommodation:</strong> Gorilla Leisure Lodge</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 7</div>
+                    <div class="day-content">
+                      <h4>Gorilla Trekking and Batwa Cultural Experience</h4>
+                      <p>After an early breakfast, go to the Uganda Wildlife Authority offices in Buhoma for an educational briefing. You then join other gorilla trekkers and are assigned to rangers and guides. The trek usually takes about 2 to 3 hours, and along the way you may see forest wildlife such as birds, forest hogs, red-tailed monkeys, black-and-white colobus monkeys and, with luck, chimpanzees.</p>
+                      <p>Once you find the gorilla family, you have one hour to watch them closely and take photographs and videos of behaviour that is strikingly close to our own. Trek back for lunch, then take part in the <strong>Batwa community experience</strong>, learning how the Batwa forest dwellers lived and about their culture and heritage. In the evening, transfer to Lake Bunyonyi for dinner and the night at <strong>Arcadia Lodges Bunyonyi</strong>.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Lunch after the trek &amp; Dinner</span>
+                        <span><strong>Accommodation:</strong> Arcadia Lodges Bunyonyi</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="itinerary-day">
+                    <div class="day-badge">Day 8</div>
+                    <div class="day-content">
+                      <h4>Lake Bunyonyi to Kampala / Entebbe Airport</h4>
+                      <p>After breakfast, set off for Kampala and Entebbe International Airport, passing again through the plantations and green, hilly farmland of southwestern Uganda. Stop for lunch in Mbarara, then continue to Entebbe for your flight, or to your home or hotel in Kampala.</p>
+                      <div class="day-meta">
+                        <span><strong>Meals:</strong> Breakfast &amp; Lunch</span>
+                        <span><strong>Drop-off:</strong> Entebbe Airport / Kampala</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </details>
+
+              <!-- Expandable Inclusions -->
+              <details class="itinerary-details">
+                <summary class="itinerary-toggle">
+                  <span>What's Included &amp; Good to Know</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="inclusion-block">
+                  <div>
+                    <h4>Included (group of 6)</h4>
+                  <ul>
+                    <li><strong>Activities:</strong> Ziwa Rhino Sanctuary, game drives, boat cruise on the Nile, visit to the top of Murchison Falls, Ishasha game drive, nature walks in Bwindi, Batwa cultural experience, wildlife photography and campfires.</li>
+                    <li><strong>Gorilla permits</strong> for the group.</li>
+                    <li><strong>Accommodation:</strong> all 7 nights for the group of 6 at the lodges named in the itinerary.</li>
+                    <li><strong>Transport:</strong> one tourist safari vehicle for the group throughout the trip.</li>
+                    <li><strong>Guides and drivers:</strong> all guide and driver fees.</li>
+                  </ul>
+                  </div>
+                  <p><strong>Peak season:</strong> This itinerary runs in peak season and services book out quickly. Early booking is strongly encouraged for your comfort and assurance.</p>
+                  <div>
+                    <h4>Travel tips</h4>
+                  <ul>
+                    <li>Pack light and leave behind anything you will not use.</li>
+                    <li>Bring light clothing such as shorts, light shirts and simple sandals, plus sports shoes for hiking on bushy or wet ground.</li>
+                    <li>Carry any personal medication, a rain jacket or sweater for cooler moments, and sunglasses for sunny spells.</li>
+                    <li>Bring a reusable water bottle to avoid single-use plastic.</li>
+                    <li>Pack a power bank, a torch and a long-lasting phone battery so you are never offline in an emergency.</li>
+                  </ul>
+                  </div>
+                </div>
+              </details>
+
+              <div class="package-tags">
+                <span class="spec-pill">Ziwa Rhinos</span>
+                <span class="spec-pill">Murchison Falls NP</span>
+                <span class="spec-pill">Gorilla Trekking</span>
+                <span class="spec-pill">Batwa Culture</span>
+                <span class="spec-pill">Lake Bunyonyi</span>
+                <span class="spec-pill">Group of 6</span>
+              </div>
+              <div class="package-footer">
+                <div class="package-pricing">
+                  <span class="pricing-label">Group of 6</span>
+                  <span class="pricing-val">$20,405 <span>/ group</span></span>
+                </div>
+                <div class="package-actions">
+                  <a href="/contact/?package=wildlife-primates-8-day-group" class="btn btn-primary">Request Quote</a>
                 </div>
               </div>
             </div>
